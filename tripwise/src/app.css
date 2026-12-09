@@ -1,0 +1,88 @@
+/* css variables */
+:root {
+    --clr-primary:    #2095AE;
+    --clr-heading:    #0f2454;
+    --clr-body:       #5e6282;
+    --clr-white:      #ffffff;
+    --clr-bg-dark:    #0f2454;
+    --clr-bg-light:   #f4f5f8;
+    --clr-bg-white:   #ffffff;
+    --clr-bg-turkuaz: #2095AE;
+    --font-primary:   "Barlow Semi Condensed", sans-serif;
+    --font-secondary: "Barlow Condensed", sans-serif;
+    --fs-body:        17px;
+    --lh-body:        1.75;
+    --lh-heading:     1.2;
+    --fw-light:       300;
+    --fw-regular:     400;
+    --fw-medium:      500;
+    --fw-semi-bold:   600;
+    --fw-bold:        700;
+}
+
+/* reset / base */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    list-style: none;
+    word-wrap: break-word;
+}
+html, body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+body {
+    font-family: var(--font-primary);
+    color: var(--clr-body);
+    font-size: var(--fs-body);
+    font-weight: var(--fw-regular);
+    line-height: var(--lh-body);
+    overflow-x: hidden;
+    background: var(--clr-bg-white);
+}
+img {
+    width: 100%;
+    height: auto;
+    transition: all 0.5s;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-secondary);
+    font-weight: var(--fw-medium);
+    line-height: var(--lh-heading);
+    margin: 0 0 15px 0;
+    color: var(--clr-heading);
+}
+p {
+    font-family: var(--font-primary);
+    font-size: var(--fs-body);
+    font-weight: var(--fw-regular);
+    line-height: var(--lh-body);
+    color: var(--clr-body);
+    margin-bottom: 15px;
+}
+
+/* page transitions */
+@keyframes fade-slide-in {
+    from { opacity: 0; transform: translateY(18px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fade-slide-out {
+    from { opacity: 1; transform: translateY(0); }
+    to   { opacity: 0; transform: translateY(-18px); }
+}
+::view-transition-old(root) {
+    animation: 300ms ease-in fade-slide-out both;
+}
+::view-transition-new(root) {
+    animation: 400ms ease-out fade-slide-in both;
+}
+
+/* ─── Utilities ─────────────────────────────────── */
+.flex    { display: flex; }
+.valign  { display: flex; align-items: center; }
+.o-hidden { overflow: hidden; }
+.bg-img  { background-size: cover; background-repeat: no-repeat; }
+.mr-20   { margin-right: 20px !important; }
+.ml-20   { margin-left:  20px !important; }

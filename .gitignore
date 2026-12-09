@@ -1,0 +1,30 @@
+# frontend
+tripwise/node_modules/
+tripwise/.svelte-kit/
+tripwise/build/
+tripwise/.output/
+tripwise/.vercel/
+tripwise/.netlify/
+tripwise/vite.config.js.timestamp-*
+tripwise/vite.config.ts.timestamp-*
+
+# backend
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/tripwise.db
+backend/*.pyc
+
+# inspiration prototypes
+other stuff/
+
+# root artefacts
+package-lock.json
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.env
+.env.*
+!.env.example
